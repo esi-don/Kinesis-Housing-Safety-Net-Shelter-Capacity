@@ -2,7 +2,7 @@ Existing subsidized and affordable housing stock dataset pipeline report
 
 Team: Pod 2
 Members: Not supplied
-Pipeline command: python -m pod2 etl --as-of 2026-11-11
+Pipeline command: python -m pod2 etl --as-of 2026-11-28
 Report status: Working prototype; integration dependencies remain
 
 1. Introduction
@@ -16,7 +16,7 @@ Source inventory and immutable snapshot hashes
     "resource_id": "f8d91828-86dd-42bd-bb0b-0a8e963b6a02",
     "resource_name": "Social and Affordable Housing",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/f8d91828-86dd-42bd-bb0b-0a8e963b6a02",
-    "path": "data\\raw\\20261111T190842894201Z\\supply_f8d91828-86dd-42bd-bb0b-0a8e963b6a02.csv",
+    "path": "data\\raw\\20261128T182429104362Z\\supply_f8d91828-86dd-42bd-bb0b-0a8e963b6a02.csv",
     "sha256": "ec230c9411f57d4cc860f0587b5a288c93716210f7d8eba0d44b73bf90c92dc0",
     "metadata_modified": "2026-09-28T02:05:08.920596",
     "bytes": 737
@@ -51,7 +51,7 @@ Resource f8d91828-86dd-42bd-bb0b-0a8e963b6a02
   "subsidizedunits": null,
   "affordableunits": 6101.0,
   "periodend": "2020-03-31",
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 
@@ -82,7 +82,7 @@ Real source rows with publisher column names and mapped events:
         "subsidizedunits": null,
         "affordableunits": 6101.0,
         "periodend": "2020-03-31",
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",

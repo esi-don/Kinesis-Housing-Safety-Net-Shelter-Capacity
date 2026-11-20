@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pod 2 housing forecast research report</title><style>
     body{font:16px/1.55 system-ui,sans-serif;color:#182b3a;background:#f7f9fc;margin:0}main{max-width:1440px;margin:auto;padding:40px 28px}h1,h2{color:#132b40;line-height:1.2}h1{font-size:36px}h2{margin-top:36px;font-size:24px}section{overflow-x:auto}table{border-collapse:collapse;background:white;width:100%;font-size:13px;margin:18px 0}th,td{border:1px solid #d5dce4;padding:10px;text-align:left;vertical-align:top}th{background:#183d58;color:white}tr:nth-child(even){background:#edf3f8}li{margin-bottom:10px}a{color:#125c93}.subtitle{font-size:18px;color:#40596e}code{overflow-wrap:anywhere}@media print{body{background:white}main{padding:0}table{font-size:9px}th{color:black;background:#ddd}}
     figure{margin:24px 0 40px}figure img{display:block;width:100%;max-width:1200px;height:auto;background:white}figcaption{max-width:1000px;color:#40596e;margin-top:10px}h3{font-size:19px}
-    </style></head><body><main><h1>Pod 2 housing forecast research report</h1><p class="subtitle">Working prototype with chronological evaluation and reproducible source snapshots</p><section><h2>What this version delivers</h2><p>Downloaded 8 official Toronto resources and loaded 291,217 provisional events. Shelter history runs from 2021-01-01 to 2026-11-10. Published waiting-list history contains 30 quarters.</p><p>Targets are occupancy counts by citywide sector and capacity unit at 7, 14 and 30 days after the latest observation, and active waiting-list counts at 1, 2 and 4 quarters. These are planning forecasts, not proven operational warnings.</p></section><section><h2>Validation findings</h2><p><strong>These outputs are research-only.</strong> 23 of 27 shelter forecasts fail at least one initial validation check. 3 of 3 backlog forecasts lose to persistence on the final holdout. Baseline reference forecasts and holdout comparisons are exported beside each candidate forecast. Initial checks assess baseline MAE and observed interval coverage; passing them does not establish operational readiness.</p></section><section><h2>Visual explanations</h2><p>Read the history first, then compare predictions with actual outcomes and simple baselines. Charts use the saved data snapshot; models have not been retrained for this visualization update.</p><figure><h3>How close are shelters to reported capacity?</h3><img src="charts/shelter_pressure.png" alt="How close are shelters to reported capacity?" loading="lazy"><figcaption>Compare the occupancy lines with the dashed threshold. Each ratio is weighted by its own reported actual capacity. The threshold is illustrative. <a href="charts/shelter_pressure.png">Download chart</a></figcaption></figure><figure><h3>Did our 7-day predictions match what happened?</h3><img src="charts/shelter_backtest.png" alt="Did our 7-day predictions match what happened?" loading="lazy"><figcaption>The orange prediction should follow the blue actual series. The dashed line is the persistence baseline. This example does not represent every sector or horizon. <a href="charts/shelter_backtest.png">Download chart</a></figcaption></figure><figure><h3>How has the housing waiting list changed?</h3><img src="charts/backlog_projection.png" alt="How has the housing waiting list changed?" loading="lazy"><figcaption>Blue shows published history. Orange dots are forecasts and vertical bars show empirical uncertainty, without guaranteed coverage. The gray dashed line is persistence. <a href="charts/backlog_projection.png">Download chart</a></figcaption></figure><figure><h3>Did the backlog model beat a simple baseline?</h3><img src="charts/backlog_model_errors.png" alt="Did the backlog model beat a simple baseline?" loading="lazy"><figcaption>Compare bars within each horizon. The orange model has larger errors than persistence. Keep the baseline visible when presenting model performance. <a href="charts/backlog_model_errors.png">Download chart</a></figcaption></figure></section><section><h2>Shelter forecasts</h2><table class="dataframe data">
+    </style></head><body><main><h1>Pod 2 housing forecast research report</h1><p class="subtitle">Working prototype with chronological evaluation and reproducible source snapshots</p><section><h2>What this version delivers</h2><p>Downloaded 8 official Toronto resources and loaded 293,452 provisional events. Shelter history runs from 2021-01-01 to 2026-11-27. Published waiting-list history contains 30 quarters.</p><p>Targets are occupancy counts by citywide sector and capacity unit at 7, 14 and 30 days after the latest observation, and active waiting-list counts at 1, 2 and 4 quarters. These are planning forecasts, not proven operational warnings.</p></section><section><h2>Validation findings</h2><p><strong>These outputs are research-only.</strong> 17 of 27 shelter forecasts fail at least one initial validation check. 3 of 3 backlog forecasts lose to persistence on the final holdout. Baseline reference forecasts and holdout comparisons are exported beside each candidate forecast. Initial checks assess baseline MAE and observed interval coverage; passing them does not establish operational readiness.</p></section><section><h2>Visual explanations</h2><p>Read the history first, then compare predictions with actual outcomes and simple baselines. Charts use the saved data snapshot; models have not been retrained for this visualization update.</p><figure><h3>How close are shelters to reported capacity?</h3><img src="charts/shelter_pressure.png" alt="How close are shelters to reported capacity?" loading="lazy"><figcaption>Compare the occupancy lines with the dashed threshold. Each ratio is weighted by its own reported actual capacity. The threshold is illustrative. <a href="charts/shelter_pressure.svg">Download chart</a></figcaption></figure><figure><h3>Did our 7-day predictions match what happened?</h3><img src="charts/shelter_backtest.png" alt="Did our 7-day predictions match what happened?" loading="lazy"><figcaption>The orange prediction should follow the blue actual series. The dashed line is the persistence baseline. This example does not represent every sector or horizon. <a href="charts/shelter_backtest.svg">Download chart</a></figcaption></figure><figure><h3>How has the housing waiting list changed?</h3><img src="charts/backlog_projection.png" alt="How has the housing waiting list changed?" loading="lazy"><figcaption>Blue shows published history. Orange dots are forecasts and vertical bars show empirical uncertainty, without guaranteed coverage. The gray dashed line is persistence. <a href="charts/backlog_projection.svg">Download chart</a></figcaption></figure><figure><h3>Did the backlog model beat a simple baseline?</h3><img src="charts/backlog_model_errors.png" alt="Did the backlog model beat a simple baseline?" loading="lazy"><figcaption>Compare bars within each horizon. The orange model has larger errors than persistence. Keep the baseline visible when presenting model performance. <a href="charts/backlog_model_errors.svg">Download chart</a></figcaption></figure></section><section><h2>Shelter forecasts</h2><table class="dataframe data">
   <thead>
     <tr style="text-align: right;">
       <th>sector</th>
@@ -24,403 +24,403 @@
       <td>Families</td>
       <td>beds</td>
       <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>14.00</td>
-      <td>14.00</td>
-      <td>13.00</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
       <td>15.00</td>
-      <td>21.00</td>
-      <td>below_threshold</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>beds</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>14.00</td>
-      <td>14.00</td>
+      <td>15.00</td>
       <td>11.00</td>
+      <td>19.00</td>
       <td>17.00</td>
-      <td>21.00</td>
       <td>below_threshold</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>14.00</td>
-      <td>14.00</td>
-      <td>7.00</td>
-      <td>21.00</td>
-      <td>21.00</td>
-      <td>below_threshold</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>592.00</td>
-      <td>592.00</td>
-      <td>579.00</td>
-      <td>605.00</td>
-      <td>599.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>rooms</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>592.00</td>
-      <td>592.00</td>
-      <td>573.00</td>
-      <td>611.00</td>
-      <td>599.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>rooms</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>592.00</td>
-      <td>592.00</td>
-      <td>569.00</td>
-      <td>615.00</td>
-      <td>599.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Men</td>
-      <td>beds</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>1,233.71</td>
-      <td>1,191.00</td>
-      <td>1,181.56</td>
-      <td>1,285.85</td>
-      <td>1,259.00</td>
-      <td>pressure</td>
-      <td>fails_baseline</td>
-      <td>boosting</td>
-    </tr>
-    <tr>
-      <td>Men</td>
-      <td>beds</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>1,300.15</td>
-      <td>1,191.00</td>
-      <td>1,226.95</td>
-      <td>1,373.36</td>
-      <td>1,259.00</td>
-      <td>pressure</td>
-      <td>fails_baseline</td>
-      <td>boosting</td>
-    </tr>
-    <tr>
-      <td>Men</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>1,336.09</td>
-      <td>1,191.00</td>
-      <td>1,203.59</td>
-      <td>1,468.60</td>
-      <td>1,259.00</td>
-      <td>pressure</td>
-      <td>fails_baseline</td>
-      <td>boosting</td>
-    </tr>
-    <tr>
-      <td>Men</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>218.00</td>
-      <td>218.00</td>
-      <td>216.00</td>
-      <td>220.00</td>
-      <td>226.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Men</td>
-      <td>rooms</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>218.00</td>
-      <td>218.00</td>
-      <td>207.00</td>
-      <td>229.00</td>
-      <td>226.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Men</td>
-      <td>rooms</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>218.00</td>
-      <td>218.00</td>
-      <td>189.00</td>
-      <td>247.00</td>
-      <td>226.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>beds</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>1,089.40</td>
-      <td>1,079.00</td>
-      <td>974.49</td>
-      <td>1,204.32</td>
-      <td>1,092.00</td>
-      <td>pressure</td>
-      <td>fails_baseline</td>
-      <td>ensemble</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>beds</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>1,095.38</td>
-      <td>1,079.00</td>
-      <td>983.12</td>
-      <td>1,207.64</td>
-      <td>1,092.00</td>
-      <td>pressure</td>
-      <td>fails_baseline</td>
-      <td>boosting</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>1,173.18</td>
-      <td>1,079.00</td>
-      <td>1,040.43</td>
-      <td>1,305.94</td>
-      <td>1,092.00</td>
-      <td>pressure</td>
-      <td>fails_baseline</td>
-      <td>ensemble</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>877.00</td>
-      <td>877.00</td>
-      <td>865.00</td>
-      <td>889.00</td>
-      <td>881.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>rooms</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>860.27</td>
-      <td>877.00</td>
-      <td>842.42</td>
-      <td>878.12</td>
-      <td>881.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>ensemble</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>rooms</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>842.08</td>
-      <td>877.00</td>
-      <td>819.01</td>
-      <td>865.15</td>
-      <td>881.00</td>
-      <td>pressure</td>
-      <td>fails_interval_coverage</td>
-      <td>ensemble</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>beds</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>612.00</td>
-      <td>612.00</td>
-      <td>593.00</td>
-      <td>631.00</td>
-      <td>631.00</td>
-      <td>pressure</td>
       <td>passes_initial_checks</td>
       <td>last</td>
     </tr>
     <tr>
-      <td>Women</td>
+      <td>Families</td>
       <td>beds</td>
       <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>612.00</td>
-      <td>612.00</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>15.00</td>
+      <td>15.00</td>
+      <td>11.00</td>
+      <td>19.00</td>
+      <td>17.00</td>
+      <td>below_threshold</td>
+      <td>passes_initial_checks</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Families</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>15.00</td>
+      <td>15.00</td>
+      <td>8.00</td>
+      <td>22.00</td>
+      <td>17.00</td>
+      <td>below_threshold</td>
+      <td>passes_initial_checks</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Families</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>571.00</td>
+      <td>571.00</td>
+      <td>560.00</td>
+      <td>582.00</td>
       <td>581.00</td>
-      <td>643.00</td>
-      <td>631.00</td>
       <td>pressure</td>
-      <td>passes_initial_checks</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>612.00</td>
-      <td>612.00</td>
-      <td>564.00</td>
-      <td>660.00</td>
-      <td>631.00</td>
-      <td>pressure</td>
-      <td>passes_initial_checks</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>141.00</td>
-      <td>141.00</td>
-      <td>137.00</td>
-      <td>145.00</td>
-      <td>154.00</td>
-      <td>below_threshold</td>
       <td>fails_interval_coverage</td>
       <td>last</td>
     </tr>
     <tr>
-      <td>Women</td>
+      <td>Families</td>
       <td>rooms</td>
       <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>141.00</td>
-      <td>141.00</td>
-      <td>137.00</td>
-      <td>145.00</td>
-      <td>154.00</td>
-      <td>below_threshold</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>571.00</td>
+      <td>571.00</td>
+      <td>553.00</td>
+      <td>589.00</td>
+      <td>581.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Families</td>
+      <td>rooms</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>571.00</td>
+      <td>571.00</td>
+      <td>552.00</td>
+      <td>590.00</td>
+      <td>581.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Men</td>
+      <td>beds</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>1,254.64</td>
+      <td>1,213.00</td>
+      <td>1,192.91</td>
+      <td>1,316.36</td>
+      <td>1,297.00</td>
+      <td>pressure</td>
+      <td>fails_baseline</td>
+      <td>boosting</td>
+    </tr>
+    <tr>
+      <td>Men</td>
+      <td>beds</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>1,267.30</td>
+      <td>1,213.00</td>
+      <td>1,186.39</td>
+      <td>1,348.21</td>
+      <td>1,297.00</td>
+      <td>pressure</td>
+      <td>fails_baseline</td>
+      <td>boosting</td>
+    </tr>
+    <tr>
+      <td>Men</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>1,332.04</td>
+      <td>1,213.00</td>
+      <td>1,196.76</td>
+      <td>1,467.32</td>
+      <td>1,297.00</td>
+      <td>pressure</td>
+      <td>fails_baseline</td>
+      <td>boosting</td>
+    </tr>
+    <tr>
+      <td>Men</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>208.00</td>
+      <td>208.00</td>
+      <td>206.00</td>
+      <td>210.00</td>
+      <td>208.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Men</td>
+      <td>rooms</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>208.00</td>
+      <td>208.00</td>
+      <td>204.00</td>
+      <td>212.00</td>
+      <td>208.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Men</td>
+      <td>rooms</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>208.00</td>
+      <td>208.00</td>
+      <td>178.00</td>
+      <td>238.00</td>
+      <td>208.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>beds</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>1,166.43</td>
+      <td>1,181.00</td>
+      <td>1,067.40</td>
+      <td>1,265.47</td>
+      <td>1,220.00</td>
+      <td>pressure</td>
+      <td>passes_initial_checks</td>
+      <td>ensemble</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>beds</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>1,178.38</td>
+      <td>1,181.00</td>
+      <td>1,080.17</td>
+      <td>1,276.59</td>
+      <td>1,220.00</td>
+      <td>pressure</td>
+      <td>passes_initial_checks</td>
+      <td>ensemble</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>1,305.77</td>
+      <td>1,181.00</td>
+      <td>1,150.93</td>
+      <td>1,460.62</td>
+      <td>1,220.00</td>
+      <td>pressure</td>
+      <td>passes_initial_checks</td>
+      <td>ensemble</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>1,002.00</td>
+      <td>1,002.00</td>
+      <td>989.00</td>
+      <td>1,015.00</td>
+      <td>1,007.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>rooms</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>1,002.00</td>
+      <td>1,002.00</td>
+      <td>983.00</td>
+      <td>1,021.00</td>
+      <td>1,007.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>rooms</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>1,002.00</td>
+      <td>1,002.00</td>
+      <td>979.00</td>
+      <td>1,025.00</td>
+      <td>1,007.00</td>
+      <td>pressure</td>
       <td>fails_interval_coverage</td>
       <td>last</td>
     </tr>
     <tr>
       <td>Women</td>
-      <td>rooms</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>141.00</td>
-      <td>141.00</td>
-      <td>133.00</td>
-      <td>149.00</td>
-      <td>154.00</td>
-      <td>below_threshold</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Youth</td>
       <td>beds</td>
       <td>7</td>
-      <td>2026-11-10</td>
-      <td>2026-11-17</td>
-      <td>691.00</td>
-      <td>691.00</td>
-      <td>682.00</td>
-      <td>700.00</td>
-      <td>738.00</td>
-      <td>below_threshold</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Youth</td>
-      <td>beds</td>
-      <td>14</td>
-      <td>2026-11-10</td>
-      <td>2026-11-24</td>
-      <td>691.00</td>
-      <td>691.00</td>
-      <td>679.00</td>
-      <td>703.00</td>
-      <td>738.00</td>
-      <td>below_threshold</td>
-      <td>fails_interval_coverage</td>
-      <td>last</td>
-    </tr>
-    <tr>
-      <td>Youth</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>2026-11-10</td>
-      <td>2026-12-10</td>
-      <td>691.00</td>
-      <td>691.00</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>631.00</td>
+      <td>631.00</td>
+      <td>613.00</td>
+      <td>649.00</td>
       <td>670.00</td>
-      <td>712.00</td>
-      <td>738.00</td>
+      <td>below_threshold</td>
+      <td>passes_initial_checks</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>beds</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>631.00</td>
+      <td>631.00</td>
+      <td>605.00</td>
+      <td>657.00</td>
+      <td>670.00</td>
+      <td>below_threshold</td>
+      <td>passes_initial_checks</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>631.00</td>
+      <td>631.00</td>
+      <td>589.00</td>
+      <td>673.00</td>
+      <td>670.00</td>
+      <td>below_threshold</td>
+      <td>passes_initial_checks</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>137.00</td>
+      <td>137.00</td>
+      <td>133.00</td>
+      <td>141.00</td>
+      <td>137.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>rooms</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>137.00</td>
+      <td>137.00</td>
+      <td>133.00</td>
+      <td>141.00</td>
+      <td>137.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>rooms</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>137.00</td>
+      <td>137.00</td>
+      <td>129.00</td>
+      <td>145.00</td>
+      <td>137.00</td>
+      <td>pressure</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Youth</td>
+      <td>beds</td>
+      <td>7</td>
+      <td>2026-11-27</td>
+      <td>2026-12-04</td>
+      <td>693.90</td>
+      <td>694.00</td>
+      <td>681.76</td>
+      <td>706.04</td>
+      <td>756.00</td>
+      <td>below_threshold</td>
+      <td>fails_interval_coverage</td>
+      <td>ensemble</td>
+    </tr>
+    <tr>
+      <td>Youth</td>
+      <td>beds</td>
+      <td>14</td>
+      <td>2026-11-27</td>
+      <td>2026-12-11</td>
+      <td>694.00</td>
+      <td>694.00</td>
+      <td>679.00</td>
+      <td>709.00</td>
+      <td>756.00</td>
+      <td>below_threshold</td>
+      <td>fails_interval_coverage</td>
+      <td>last</td>
+    </tr>
+    <tr>
+      <td>Youth</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>2026-11-27</td>
+      <td>2026-12-27</td>
+      <td>694.00</td>
+      <td>694.00</td>
+      <td>672.00</td>
+      <td>716.00</td>
+      <td>756.00</td>
       <td>below_threshold</td>
       <td>passes_initial_checks</td>
       <td>last</td>
@@ -449,10 +449,10 @@
       <td>7</td>
       <td>last</td>
       <td>84</td>
-      <td>0.67</td>
-      <td>1.47</td>
-      <td>-0.67</td>
-      <td>0.83</td>
+      <td>0.98</td>
+      <td>1.85</td>
+      <td>-0.48</td>
+      <td>1.00</td>
       <td>Unavailable</td>
       <td>Unavailable</td>
     </tr>
@@ -462,36 +462,36 @@
       <td>14</td>
       <td>last</td>
       <td>77</td>
-      <td>1.45</td>
-      <td>2.74</td>
-      <td>-1.45</td>
+      <td>1.06</td>
+      <td>2.21</td>
+      <td>-0.52</td>
+      <td>0.94</td>
+      <td>Unavailable</td>
+      <td>Unavailable</td>
+    </tr>
+    <tr>
+      <td>Families</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>last</td>
+      <td>61</td>
+      <td>1.34</td>
+      <td>2.48</td>
+      <td>-0.66</td>
+      <td>1.00</td>
+      <td>Unavailable</td>
+      <td>Unavailable</td>
+    </tr>
+    <tr>
+      <td>Families</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>last</td>
+      <td>84</td>
+      <td>7.42</td>
+      <td>11.01</td>
+      <td>5.27</td>
       <td>0.82</td>
-      <td>Unavailable</td>
-      <td>Unavailable</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>last</td>
-      <td>61</td>
-      <td>3.10</td>
-      <td>4.71</td>
-      <td>-3.10</td>
-      <td>0.77</td>
-      <td>Unavailable</td>
-      <td>Unavailable</td>
-    </tr>
-    <tr>
-      <td>Families</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>last</td>
-      <td>84</td>
-      <td>7.40</td>
-      <td>11.32</td>
-      <td>5.12</td>
-      <td>0.82</td>
       <td>1.00</td>
       <td>1.00</td>
     </tr>
@@ -501,10 +501,10 @@
       <td>14</td>
       <td>last</td>
       <td>77</td>
-      <td>13.55</td>
-      <td>18.71</td>
-      <td>10.84</td>
-      <td>0.71</td>
+      <td>10.90</td>
+      <td>14.44</td>
+      <td>8.19</td>
+      <td>0.79</td>
       <td>1.00</td>
       <td>1.00</td>
     </tr>
@@ -514,10 +514,10 @@
       <td>30</td>
       <td>last</td>
       <td>61</td>
-      <td>26.18</td>
-      <td>29.84</td>
-      <td>26.02</td>
-      <td>0.36</td>
+      <td>16.15</td>
+      <td>20.85</td>
+      <td>15.46</td>
+      <td>0.51</td>
       <td>1.00</td>
       <td>1.00</td>
     </tr>
@@ -527,12 +527,12 @@
       <td>7</td>
       <td>boosting</td>
       <td>84</td>
-      <td>15.64</td>
-      <td>17.46</td>
-      <td>15.10</td>
+      <td>21.16</td>
+      <td>24.91</td>
+      <td>20.76</td>
       <td>1.00</td>
-      <td>0.66</td>
-      <td>0.96</td>
+      <td>0.53</td>
+      <td>0.98</td>
     </tr>
     <tr>
       <td>Men</td>
@@ -540,11 +540,11 @@
       <td>14</td>
       <td>boosting</td>
       <td>77</td>
-      <td>26.17</td>
-      <td>28.04</td>
-      <td>26.17</td>
-      <td>1.00</td>
-      <td>0.64</td>
+      <td>34.09</td>
+      <td>39.92</td>
+      <td>34.09</td>
+      <td>0.95</td>
+      <td>0.47</td>
       <td>1.00</td>
     </tr>
     <tr>
@@ -553,11 +553,11 @@
       <td>30</td>
       <td>boosting</td>
       <td>61</td>
-      <td>58.40</td>
-      <td>61.60</td>
-      <td>58.40</td>
+      <td>59.49</td>
+      <td>64.43</td>
+      <td>59.49</td>
       <td>1.00</td>
-      <td>0.61</td>
+      <td>0.33</td>
       <td>1.00</td>
     </tr>
     <tr>
@@ -566,10 +566,10 @@
       <td>7</td>
       <td>last</td>
       <td>84</td>
-      <td>6.33</td>
-      <td>10.45</td>
-      <td>5.86</td>
-      <td>0.31</td>
+      <td>6.77</td>
+      <td>10.65</td>
+      <td>6.44</td>
+      <td>0.26</td>
       <td>0.98</td>
       <td>1.00</td>
     </tr>
@@ -579,10 +579,10 @@
       <td>14</td>
       <td>last</td>
       <td>77</td>
-      <td>12.29</td>
-      <td>17.56</td>
-      <td>12.26</td>
-      <td>0.71</td>
+      <td>13.82</td>
+      <td>18.13</td>
+      <td>13.82</td>
+      <td>0.10</td>
       <td>0.97</td>
       <td>1.00</td>
     </tr>
@@ -592,9 +592,9 @@
       <td>30</td>
       <td>last</td>
       <td>61</td>
-      <td>29.74</td>
-      <td>34.38</td>
-      <td>29.74</td>
+      <td>32.93</td>
+      <td>35.79</td>
+      <td>32.93</td>
       <td>0.51</td>
       <td>0.97</td>
       <td>1.00</td>
@@ -605,168 +605,168 @@
       <td>7</td>
       <td>ensemble</td>
       <td>84</td>
-      <td>6.06</td>
-      <td>7.52</td>
-      <td>2.31</td>
+      <td>12.19</td>
+      <td>26.14</td>
+      <td>-2.85</td>
+      <td>0.96</td>
       <td>1.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>beds</td>
-      <td>14</td>
-      <td>boosting</td>
-      <td>77</td>
-      <td>6.78</td>
-      <td>9.41</td>
-      <td>0.59</td>
-      <td>1.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>ensemble</td>
-      <td>61</td>
-      <td>7.27</td>
-      <td>8.81</td>
-      <td>3.13</td>
-      <td>1.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>last</td>
-      <td>84</td>
-      <td>16.38</td>
-      <td>20.40</td>
-      <td>16.07</td>
-      <td>0.48</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>rooms</td>
-      <td>14</td>
-      <td>ensemble</td>
-      <td>77</td>
-      <td>30.04</td>
-      <td>34.96</td>
-      <td>30.04</td>
-      <td>0.32</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Mixed Adult</td>
-      <td>rooms</td>
-      <td>30</td>
-      <td>ensemble</td>
-      <td>61</td>
-      <td>64.44</td>
-      <td>65.56</td>
-      <td>64.44</td>
-      <td>0.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>beds</td>
-      <td>7</td>
-      <td>last</td>
-      <td>84</td>
-      <td>6.14</td>
-      <td>7.86</td>
-      <td>4.62</td>
-      <td>1.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>beds</td>
-      <td>14</td>
-      <td>last</td>
-      <td>77</td>
-      <td>9.75</td>
-      <td>12.09</td>
-      <td>8.97</td>
-      <td>1.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>beds</td>
-      <td>30</td>
-      <td>last</td>
-      <td>61</td>
-      <td>17.72</td>
-      <td>19.68</td>
-      <td>17.72</td>
-      <td>1.00</td>
-      <td>1.00</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>rooms</td>
-      <td>7</td>
-      <td>last</td>
-      <td>84</td>
-      <td>2.75</td>
-      <td>3.84</td>
-      <td>2.15</td>
-      <td>0.87</td>
-      <td>0.99</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>rooms</td>
-      <td>14</td>
-      <td>last</td>
-      <td>77</td>
-      <td>4.90</td>
-      <td>6.16</td>
-      <td>4.25</td>
-      <td>0.66</td>
-      <td>0.99</td>
-      <td>1.00</td>
-    </tr>
-    <tr>
-      <td>Women</td>
-      <td>rooms</td>
-      <td>30</td>
-      <td>last</td>
-      <td>61</td>
-      <td>8.31</td>
-      <td>10.73</td>
-      <td>8.28</td>
-      <td>0.61</td>
       <td>0.98</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>beds</td>
+      <td>14</td>
+      <td>ensemble</td>
+      <td>77</td>
+      <td>13.90</td>
+      <td>31.79</td>
+      <td>-7.08</td>
+      <td>0.96</td>
+      <td>1.00</td>
+      <td>0.97</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>ensemble</td>
+      <td>61</td>
+      <td>15.62</td>
+      <td>31.75</td>
+      <td>-4.58</td>
+      <td>1.00</td>
+      <td>1.00</td>
+      <td>0.97</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>last</td>
+      <td>84</td>
+      <td>24.29</td>
+      <td>31.19</td>
+      <td>4.64</td>
+      <td>0.36</td>
+      <td>1.00</td>
+      <td>0.86</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>rooms</td>
+      <td>14</td>
+      <td>last</td>
+      <td>77</td>
+      <td>40.78</td>
+      <td>50.52</td>
+      <td>14.13</td>
+      <td>0.31</td>
+      <td>1.00</td>
+      <td>0.87</td>
+    </tr>
+    <tr>
+      <td>Mixed Adult</td>
+      <td>rooms</td>
+      <td>30</td>
+      <td>last</td>
+      <td>61</td>
+      <td>64.52</td>
+      <td>67.12</td>
+      <td>50.07</td>
+      <td>0.05</td>
+      <td>1.00</td>
+      <td>0.92</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>beds</td>
+      <td>7</td>
+      <td>last</td>
+      <td>84</td>
+      <td>7.98</td>
+      <td>10.27</td>
+      <td>2.07</td>
+      <td>0.92</td>
+      <td>0.99</td>
+      <td>0.91</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>beds</td>
+      <td>14</td>
+      <td>last</td>
+      <td>77</td>
+      <td>11.83</td>
+      <td>14.67</td>
+      <td>4.40</td>
+      <td>0.95</td>
+      <td>1.00</td>
+      <td>0.92</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>beds</td>
+      <td>30</td>
+      <td>last</td>
+      <td>61</td>
+      <td>13.36</td>
+      <td>15.68</td>
+      <td>12.15</td>
+      <td>1.00</td>
+      <td>1.00</td>
+      <td>0.95</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>rooms</td>
+      <td>7</td>
+      <td>last</td>
+      <td>84</td>
+      <td>3.68</td>
+      <td>5.62</td>
+      <td>2.89</td>
+      <td>0.80</td>
+      <td>0.96</td>
+      <td>1.00</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>rooms</td>
+      <td>14</td>
+      <td>last</td>
+      <td>77</td>
+      <td>6.83</td>
+      <td>8.99</td>
+      <td>6.18</td>
+      <td>0.56</td>
+      <td>0.96</td>
+      <td>1.00</td>
+    </tr>
+    <tr>
+      <td>Women</td>
+      <td>rooms</td>
+      <td>30</td>
+      <td>last</td>
+      <td>61</td>
+      <td>13.59</td>
+      <td>16.15</td>
+      <td>13.56</td>
+      <td>0.34</td>
+      <td>0.95</td>
       <td>1.00</td>
     </tr>
     <tr>
       <td>Youth</td>
       <td>beds</td>
       <td>7</td>
-      <td>last</td>
+      <td>ensemble</td>
       <td>84</td>
-      <td>7.17</td>
-      <td>9.51</td>
-      <td>1.36</td>
-      <td>0.73</td>
-      <td>0.65</td>
-      <td>0.87</td>
+      <td>6.99</td>
+      <td>9.26</td>
+      <td>2.94</td>
+      <td>0.82</td>
+      <td>0.00</td>
+      <td>0.00</td>
     </tr>
     <tr>
       <td>Youth</td>
@@ -774,12 +774,12 @@
       <td>14</td>
       <td>last</td>
       <td>77</td>
-      <td>10.42</td>
-      <td>12.45</td>
-      <td>2.73</td>
-      <td>0.62</td>
-      <td>0.32</td>
-      <td>0.88</td>
+      <td>9.65</td>
+      <td>11.61</td>
+      <td>0.48</td>
+      <td>0.82</td>
+      <td>0.00</td>
+      <td>0.00</td>
     </tr>
     <tr>
       <td>Youth</td>
@@ -787,11 +787,11 @@
       <td>30</td>
       <td>last</td>
       <td>61</td>
-      <td>8.79</td>
-      <td>10.34</td>
-      <td>5.41</td>
+      <td>6.66</td>
+      <td>8.40</td>
+      <td>1.57</td>
       <td>1.00</td>
-      <td>0.05</td>
+      <td>0.20</td>
       <td>1.00</td>
     </tr>
   </tbody>
@@ -832,7 +832,7 @@
       <td>drift4</td>
       <td>11</td>
       <td>pod2-v0.1</td>
-      <td>2026-11-11T19:34:57.472339+00:00</td>
+      <td>2026-11-28T18:28:15.416158+00:00</td>
       <td>Toronto citywide</td>
       <td>research_only_small_sample_revised_history</td>
       <td>fails_baseline</td>
@@ -854,7 +854,7 @@
       <td>drift4</td>
       <td>10</td>
       <td>pod2-v0.1</td>
-      <td>2026-11-11T19:34:57.609518+00:00</td>
+      <td>2026-11-28T18:28:15.682288+00:00</td>
       <td>Toronto citywide</td>
       <td>research_only_small_sample_revised_history</td>
       <td>fails_baseline</td>
@@ -876,7 +876,7 @@
       <td>drift4</td>
       <td>8</td>
       <td>pod2-v0.1</td>
-      <td>2026-11-11T19:34:58.337092+00:00</td>
+      <td>2026-11-28T18:28:15.891549+00:00</td>
       <td>Toronto citywide</td>
       <td>research_only_small_sample_revised_history</td>
       <td>fails_baseline</td>
@@ -1170,7 +1170,7 @@
       <td>shelter</td>
       <td>Daily shelter overnight occupancy</td>
       <td>42714176-4f05-44e6-b157-2b57f29b856a</td>
-      <td>76f1888e841279ad6c7992fa841e6b9ef47b4a10cb8742b946e7a34599a4ddfc</td>
+      <td>0e45a1cb0142ee921edb36c4955efbaa6f7529722633b7e151d7eb31d017c92b</td>
     </tr>
     <tr>
       <td>shelter</td>

@@ -2,7 +2,7 @@ Daily shelter occupancy and actual capacity dataset pipeline report
 
 Team: Pod 2
 Members: Not supplied
-Pipeline command: python -m pod2 etl --as-of 2026-11-11
+Pipeline command: python -m pod2 etl --as-of 2026-11-28
 Report status: Working prototype; integration dependencies remain
 
 1. Introduction
@@ -16,10 +16,10 @@ Source inventory and immutable snapshot hashes
     "resource_id": "42714176-4f05-44e6-b157-2b57f29b856a",
     "resource_name": "Daily shelter overnight occupancy",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/42714176-4f05-44e6-b157-2b57f29b856a",
-    "path": "data\\raw\\20261111T190842894201Z\\shelter_42714176-4f05-44e6-b157-2b57f29b856a.csv",
-    "sha256": "76f1888e841279ad6c7992fa841e6b9ef47b4a10cb8742b946e7a34599a4ddfc",
-    "metadata_modified": "2026-11-11T14:23:21.087399",
-    "bytes": 12165307
+    "path": "data\\raw\\20261128T182429104362Z\\shelter_42714176-4f05-44e6-b157-2b57f29b856a.csv",
+    "sha256": "0e45a1cb0142ee921edb36c4955efbaa6f7529722633b7e151d7eb31d017c92b",
+    "metadata_modified": "2026-11-28T14:23:16.793573",
+    "bytes": 12817412
   },
   {
     "pipeline": "shelter",
@@ -27,9 +27,9 @@ Source inventory and immutable snapshot hashes
     "resource_id": "5dc4fbfc-0951-45e8-ae30-962af9dcaf7c",
     "resource_name": "daily-shelter-overnight-service-occupancy-capacity-2025",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/5dc4fbfc-0951-45e8-ae30-962af9dcaf7c",
-    "path": "data\\raw\\20261111T190842894201Z\\shelter_5dc4fbfc-0951-45e8-ae30-962af9dcaf7c.csv",
+    "path": "data\\raw\\20261128T182429104362Z\\shelter_5dc4fbfc-0951-45e8-ae30-962af9dcaf7c.csv",
     "sha256": "229dd1791055edee38618d781b1e06a8eea2877b649a7672b008b79247bf828c",
-    "metadata_modified": "2026-04-16T13:38:38.195969",
+    "metadata_modified": "2026-11-23T20:01:05.589483",
     "bytes": 14907076
   },
   {
@@ -38,9 +38,9 @@ Source inventory and immutable snapshot hashes
     "resource_id": "fc409fd7-0348-49d7-bba9-70ac1a8c727c",
     "resource_name": "daily-shelter-overnight-service-occupancy-capacity-2024",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/fc409fd7-0348-49d7-bba9-70ac1a8c727c",
-    "path": "data\\raw\\20261111T190842894201Z\\shelter_fc409fd7-0348-49d7-bba9-70ac1a8c727c.csv",
+    "path": "data\\raw\\20261128T182429104362Z\\shelter_fc409fd7-0348-49d7-bba9-70ac1a8c727c.csv",
     "sha256": "11aa03fb45d6cddab86250c0813c554951acb22ec1a469c9d27d6619b3db474b",
-    "metadata_modified": "2026-02-20T17:32:29.709638",
+    "metadata_modified": "2026-11-23T20:01:23.219905",
     "bytes": 14071890
   },
   {
@@ -49,9 +49,9 @@ Source inventory and immutable snapshot hashes
     "resource_id": "62786156-b463-4c04-b286-c23f32c726ab",
     "resource_name": "daily-shelter-overnight-service-occupancy-capacity-2023",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/62786156-b463-4c04-b286-c23f32c726ab",
-    "path": "data\\raw\\20261111T190842894201Z\\shelter_62786156-b463-4c04-b286-c23f32c726ab.csv",
+    "path": "data\\raw\\20261128T182429104362Z\\shelter_62786156-b463-4c04-b286-c23f32c726ab.csv",
     "sha256": "ebd7b1cade4382aba333197f711482b835071af835e2d8ee9ee41fee33b8b8bd",
-    "metadata_modified": "2026-02-20T17:32:47.186787",
+    "metadata_modified": "2026-11-23T20:01:40.460090",
     "bytes": 14952981
   },
   {
@@ -60,9 +60,9 @@ Source inventory and immutable snapshot hashes
     "resource_id": "1cc46acb-c6d3-4537-93ef-3ebad039275c",
     "resource_name": "daily-shelter-overnight-service-occupancy-capacity-2022",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/1cc46acb-c6d3-4537-93ef-3ebad039275c",
-    "path": "data\\raw\\20261111T190842894201Z\\shelter_1cc46acb-c6d3-4537-93ef-3ebad039275c.csv",
+    "path": "data\\raw\\20261128T182429104362Z\\shelter_1cc46acb-c6d3-4537-93ef-3ebad039275c.csv",
     "sha256": "196a58c02cd9f30689dab2a9f249a1b6fce4b013b0be078a94f31a29d6c31dd9",
-    "metadata_modified": "2026-02-20T17:33:05.159394",
+    "metadata_modified": "2026-11-23T20:01:58.294302",
     "bytes": 14814332
   },
   {
@@ -71,9 +71,9 @@ Source inventory and immutable snapshot hashes
     "resource_id": "da8854b8-e570-4de2-b051-a906b62fe7f8",
     "resource_name": "daily-shelter-overnight-service-occupancy-capacity-2021",
     "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/datastore/dump/da8854b8-e570-4de2-b051-a906b62fe7f8",
-    "path": "data\\raw\\20261111T190842894201Z\\shelter_da8854b8-e570-4de2-b051-a906b62fe7f8.csv",
+    "path": "data\\raw\\20261128T182429104362Z\\shelter_da8854b8-e570-4de2-b051-a906b62fe7f8.csv",
     "sha256": "e297917c87fe07ff80ebb1feb6029752faf1bedf5dd54759180285f17a49e1c1",
-    "metadata_modified": "2026-02-20T17:33:22.293167",
+    "metadata_modified": "2026-11-23T20:02:17.107905",
     "bytes": 15253017
   }
 ]
@@ -113,7 +113,7 @@ Resource 42714176-4f05-44e6-b157-2b57f29b856a
   "valid": true,
   "overcapacity": false,
   "occupancyrate": 0.8859060402684564,
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 Resource 5dc4fbfc-0951-45e8-ae30-962af9dcaf7c
@@ -131,7 +131,7 @@ Resource 5dc4fbfc-0951-45e8-ae30-962af9dcaf7c
   "valid": true,
   "overcapacity": false,
   "occupancyrate": 1.0,
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 Resource fc409fd7-0348-49d7-bba9-70ac1a8c727c
@@ -149,7 +149,7 @@ Resource fc409fd7-0348-49d7-bba9-70ac1a8c727c
   "valid": true,
   "overcapacity": false,
   "occupancyrate": 1.0,
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 Resource 62786156-b463-4c04-b286-c23f32c726ab
@@ -167,7 +167,7 @@ Resource 62786156-b463-4c04-b286-c23f32c726ab
   "valid": true,
   "overcapacity": false,
   "occupancyrate": 1.0,
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 Resource 1cc46acb-c6d3-4537-93ef-3ebad039275c
@@ -185,7 +185,7 @@ Resource 1cc46acb-c6d3-4537-93ef-3ebad039275c
   "valid": true,
   "overcapacity": false,
   "occupancyrate": 1.0,
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 Resource da8854b8-e570-4de2-b051-a906b62fe7f8
@@ -203,7 +203,7 @@ Resource da8854b8-e570-4de2-b051-a906b62fe7f8
   "valid": true,
   "overcapacity": false,
   "occupancyrate": 0.896551724137931,
-  "availableat": "2026-11-11T19:08:42.894201+00:00",
+  "availableat": "2026-11-28T18:24:29.104554+00:00",
   "availabilitybasis": "snapshot_download"
 }
 
@@ -269,7 +269,7 @@ Real source rows with publisher column names and mapped events:
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 0.8859060402684564,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -340,7 +340,7 @@ Real source rows with publisher column names and mapped events:
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -411,7 +411,7 @@ Real source rows with publisher column names and mapped events:
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -482,7 +482,7 @@ Real source rows with publisher column names and mapped events:
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -553,7 +553,7 @@ Real source rows with publisher column names and mapped events:
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -624,7 +624,7 @@ Real source rows with publisher column names and mapped events:
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 0.896551724137931,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",

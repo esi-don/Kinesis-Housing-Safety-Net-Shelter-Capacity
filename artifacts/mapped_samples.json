@@ -58,7 +58,7 @@
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 0.8859060402684564,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -129,7 +129,7 @@
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -200,7 +200,7 @@
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -271,7 +271,7 @@
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -342,7 +342,7 @@
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 1.0,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -413,7 +413,7 @@
         "valid": true,
         "overcapacity": false,
         "occupancyrate": 0.896551724137931,
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -493,7 +493,7 @@
         "torontocommunityhousingcorporation": 393.0,
         "cooppnprentsupplement": 129.0,
         "periodend": "2019-03-31",
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",
@@ -529,7 +529,7 @@
         "subsidizedunits": null,
         "affordableunits": 6101.0,
         "periodend": "2020-03-31",
-        "availableat": "2026-11-11T19:08:42.894201+00:00",
+        "availableat": "2026-11-28T18:24:29.104554+00:00",
         "availabilitybasis": "snapshot_download"
       },
       "consent_method": "public_data",

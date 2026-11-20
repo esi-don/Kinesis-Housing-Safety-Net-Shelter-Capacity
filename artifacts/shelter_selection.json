@@ -4,10 +4,10 @@
     "unit": "beds",
     "horizon": 7,
     "selected": "last",
-    "development_n": 157,
-    "training_n": 797,
+    "development_n": 174,
+    "training_n": 814,
     "holdout_n": 84,
-    "radius90": 1.0,
+    "radius90": 4.0,
     "status": "trained"
   },
   {
@@ -15,10 +15,10 @@
     "unit": "beds",
     "horizon": 14,
     "selected": "last",
-    "development_n": 157,
-    "training_n": 780,
+    "development_n": 174,
+    "training_n": 797,
     "holdout_n": 77,
-    "radius90": 3.0,
+    "radius90": 4.0,
     "status": "trained"
   },
   {
@@ -26,8 +26,8 @@
     "unit": "beds",
     "horizon": 30,
     "selected": "last",
-    "development_n": 157,
-    "training_n": 748,
+    "development_n": 174,
+    "training_n": 765,
     "holdout_n": 61,
     "radius90": 7.0,
     "status": "trained"
@@ -38,9 +38,9 @@
     "horizon": 7,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
-    "radius90": 13.0,
+    "radius90": 11.0,
     "status": "trained"
   },
   {
@@ -49,31 +49,31 @@
     "horizon": 14,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
+    "radius90": 18.0,
+    "status": "trained"
+  },
+  {
+    "sector": "Families",
+    "unit": "rooms",
+    "horizon": 30,
+    "selected": "last",
+    "development_n": 180,
+    "training_n": 2099,
+    "holdout_n": 61,
     "radius90": 19.0,
     "status": "trained"
   },
   {
-    "sector": "Families",
-    "unit": "rooms",
-    "horizon": 30,
-    "selected": "last",
-    "development_n": 180,
-    "training_n": 2082,
-    "holdout_n": 61,
-    "radius90": 23.0,
-    "status": "trained"
-  },
-  {
     "sector": "Men",
     "unit": "beds",
     "horizon": 7,
     "selected": "boosting",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
-    "radius90": 52.14502234534734,
+    "radius90": 61.72349717949146,
     "status": "trained"
   },
   {
@@ -82,9 +82,9 @@
     "horizon": 14,
     "selected": "boosting",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
-    "radius90": 73.20467169233734,
+    "radius90": 80.91004768408493,
     "status": "trained"
   },
   {
@@ -93,9 +93,9 @@
     "horizon": 30,
     "selected": "boosting",
     "development_n": 180,
-    "training_n": 2082,
+    "training_n": 2099,
     "holdout_n": 61,
-    "radius90": 132.50372784495744,
+    "radius90": 135.27970523124418,
     "status": "trained"
   },
   {
@@ -104,7 +104,7 @@
     "horizon": 7,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
     "radius90": 2.0,
     "status": "trained"
@@ -115,9 +115,9 @@
     "horizon": 14,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
-    "radius90": 11.0,
+    "radius90": 4.0,
     "status": "trained"
   },
   {
@@ -126,9 +126,9 @@
     "horizon": 30,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2082,
+    "training_n": 2099,
     "holdout_n": 61,
-    "radius90": 29.0,
+    "radius90": 30.0,
     "status": "trained"
   },
   {
@@ -137,20 +137,20 @@
     "horizon": 7,
     "selected": "ensemble",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
-    "radius90": 114.91637707151358,
+    "radius90": 99.03917334049083,
     "status": "trained"
   },
   {
     "sector": "Mixed Adult",
     "unit": "beds",
     "horizon": 14,
-    "selected": "boosting",
+    "selected": "ensemble",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
-    "radius90": 112.26090523177686,
+    "radius90": 98.20937596938984,
     "status": "trained"
   },
   {
@@ -159,9 +159,9 @@
     "horizon": 30,
     "selected": "ensemble",
     "development_n": 180,
-    "training_n": 2082,
+    "training_n": 2099,
     "holdout_n": 61,
-    "radius90": 132.7561246709745,
+    "radius90": 154.84401876534412,
     "status": "trained"
   },
   {
@@ -170,53 +170,53 @@
     "horizon": 7,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
-    "radius90": 12.0,
+    "radius90": 13.0,
     "status": "trained"
   },
   {
     "sector": "Mixed Adult",
     "unit": "rooms",
     "horizon": 14,
-    "selected": "ensemble",
-    "development_n": 180,
-    "training_n": 2098,
-    "holdout_n": 77,
-    "radius90": 17.84922599276888,
-    "status": "trained"
-  },
-  {
-    "sector": "Mixed Adult",
-    "unit": "rooms",
-    "horizon": 30,
-    "selected": "ensemble",
-    "development_n": 180,
-    "training_n": 2082,
-    "holdout_n": 61,
-    "radius90": 23.072873239824276,
-    "status": "trained"
-  },
-  {
-    "sector": "Women",
-    "unit": "beds",
-    "horizon": 7,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2105,
-    "holdout_n": 84,
+    "training_n": 2115,
+    "holdout_n": 77,
     "radius90": 19.0,
     "status": "trained"
   },
   {
+    "sector": "Mixed Adult",
+    "unit": "rooms",
+    "horizon": 30,
+    "selected": "last",
+    "development_n": 180,
+    "training_n": 2099,
+    "holdout_n": 61,
+    "radius90": 23.0,
+    "status": "trained"
+  },
+  {
+    "sector": "Women",
+    "unit": "beds",
+    "horizon": 7,
+    "selected": "last",
+    "development_n": 180,
+    "training_n": 2122,
+    "holdout_n": 84,
+    "radius90": 18.0,
+    "status": "trained"
+  },
+  {
     "sector": "Women",
     "unit": "beds",
     "horizon": 14,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
-    "radius90": 31.0,
+    "radius90": 26.0,
     "status": "trained"
   },
   {
@@ -225,9 +225,9 @@
     "horizon": 30,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2082,
+    "training_n": 2099,
     "holdout_n": 61,
-    "radius90": 48.0,
+    "radius90": 42.0,
     "status": "trained"
   },
   {
@@ -236,7 +236,7 @@
     "horizon": 7,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
     "radius90": 4.0,
     "status": "trained"
@@ -247,7 +247,7 @@
     "horizon": 14,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
     "radius90": 4.0,
     "status": "trained"
@@ -258,7 +258,7 @@
     "horizon": 30,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2082,
+    "training_n": 2099,
     "holdout_n": 61,
     "radius90": 8.0,
     "status": "trained"
@@ -267,11 +267,11 @@
     "sector": "Youth",
     "unit": "beds",
     "horizon": 7,
-    "selected": "last",
+    "selected": "ensemble",
     "development_n": 180,
-    "training_n": 2105,
+    "training_n": 2122,
     "holdout_n": 84,
-    "radius90": 9.0,
+    "radius90": 12.139221452051174,
     "status": "trained"
   },
   {
@@ -280,9 +280,9 @@
     "horizon": 14,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2098,
+    "training_n": 2115,
     "holdout_n": 77,
-    "radius90": 12.0,
+    "radius90": 15.0,
     "status": "trained"
   },
   {
@@ -291,9 +291,9 @@
     "horizon": 30,
     "selected": "last",
     "development_n": 180,
-    "training_n": 2082,
+    "training_n": 2099,
     "holdout_n": 61,
-    "radius90": 21.0,
+    "radius90": 22.0,
     "status": "trained"
   },
   {

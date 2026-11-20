@@ -1,9 +1,9 @@
 [
   {
     "unit": "beds",
-    "programs": 91,
+    "programs": 90,
     "clusters": 3,
-    "silhouette": 0.5699844290804895,
+    "silhouette": 0.5073171475428709,
     "seed_stability_ari": 1.0,
     "interpretation": "exploratory recent operational profiles; not spatial or demographic vulnerability",
     "temporal_stability": "not_evaluated"
@@ -12,7 +12,7 @@
     "unit": "rooms",
     "programs": 32,
     "clusters": 3,
-    "silhouette": 0.44994316449955796,
+    "silhouette": 0.45788010050884725,
     "seed_stability_ari": 1.0,
     "interpretation": "exploratory recent operational profiles; not spatial or demographic vulnerability",
     "temporal_stability": "not_evaluated"
